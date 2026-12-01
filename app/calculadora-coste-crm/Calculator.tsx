@@ -62,6 +62,16 @@ export function Calculator() {
                 <td className="px-4 py-2">
                   <p className="font-medium text-gray-900">{r.tool} <span className="font-normal text-gray-600">· {r.plan}</span></p>
                   {r.note && <p className="text-xs text-gray-500">{r.note}</p>}
+                  {r.available && r.tool.toLowerCase().includes('zoho') && (
+                    <a
+                      href="/api/r/zoho-crm/calculadora-coste-crm"
+                      rel="sponsored nofollow noopener"
+                      target="_blank"
+                      className="mt-1 inline-block text-xs font-medium text-blue-700 underline"
+                    >
+                      Probar Zoho CRM (enlace de afiliado)
+                    </a>
+                  )}
                   {!r.available && r.maxUsers !== undefined && (
                     <p className="text-xs text-amber-700">No disponible con {users} usuarios (límite: {r.maxUsers}).</p>
                   )}
