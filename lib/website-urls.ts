@@ -1,6 +1,7 @@
 // Official website fallback URLs for programs not yet registered as affiliates
 export const WEBSITE_URLS: Record<string, string> = {
   holded: 'https://www.holded.com/es',
+  puli: 'https://puli.es/',
   zapier: 'https://zapier.com/',
   anfix: 'https://anfix.com/',
   pipedrive: 'https://www.pipedrive.com/es',
