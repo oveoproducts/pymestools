@@ -28,6 +28,101 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/email-marketing/como-conectar-activecampaign-con-sage',
+        destination: '/email-marketing',
+        permanent: true,
+      },
+      {
+        source: '/email-marketing/como-conectar-brevo-con-factorial',
+        destination: '/email-marketing',
+        permanent: true,
+      },
+      {
+        source: '/email-marketing/como-conectar-brevo-con-sage',
+        destination: '/email-marketing',
+        permanent: true,
+      },
+      {
+        source: '/email-marketing/como-conectar-getresponse-con-holded',
+        destination: '/email-marketing',
+        permanent: true,
+      },
+      {
+        source: '/email-marketing/como-conectar-getresponse-con-sage',
+        destination: '/email-marketing',
+        permanent: true,
+      },
+      {
+        source: '/automatizacion/como-conectar-holded-con-crm',
+        destination: '/automatizacion',
+        permanent: true,
+      },
+      {
+        source: '/hosting/como-conectar-hostinger-con-sage',
+        destination: '/hosting',
+        permanent: true,
+      },
+      {
+        source: '/crm/como-conectar-hubspot-con-holded',
+        destination: '/crm',
+        permanent: true,
+      },
+      {
+        source: '/crm/como-conectar-hubspot-con-sage',
+        destination: '/crm',
+        permanent: true,
+      },
+      {
+        source: '/automatizacion/como-conectar-make-con-holded',
+        destination: '/automatizacion',
+        permanent: true,
+      },
+      {
+        source: '/automatizacion/como-conectar-make-con-sage',
+        destination: '/automatizacion',
+        permanent: true,
+      },
+      {
+        source: '/productividad/como-conectar-notion-con-sage',
+        destination: '/productividad',
+        permanent: true,
+      },
+      {
+        source: '/facturacion/como-conectar-quipu-con-factorial',
+        destination: '/facturacion',
+        permanent: true,
+      },
+      {
+        source: '/facturacion/como-conectar-quipu-con-holded',
+        destination: '/facturacion',
+        permanent: true,
+      },
+      {
+        source: '/facturacion/como-conectar-quipu-con-sage',
+        destination: '/facturacion',
+        permanent: true,
+      },
+      {
+        source: '/automatizacion/como-conectar-tidio-con-holded',
+        destination: '/automatizacion',
+        permanent: true,
+      },
+      {
+        source: '/automatizacion/como-conectar-tidio-con-sage',
+        destination: '/automatizacion',
+        permanent: true,
+      },
+      {
+        source: '/crm/como-conectar-zoho-crm-con-holded',
+        destination: '/crm',
+        permanent: true,
+      },
+      {
+        source: '/crm/como-conectar-zoho-crm-con-sage',
+        destination: '/crm',
+        permanent: true,
+      },
+      {
         source: '/email-marketing/como-conectar-getresponse-con-factorial',
         destination: '/email-marketing',
         permanent: true,
