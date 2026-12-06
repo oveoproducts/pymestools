@@ -158,6 +158,14 @@ async function enqueueNextApprovedKeyword(): Promise<boolean> {
     if (queuedIds.has(kw.id)) continue
 
     const slug = keywordToSlug(kw.keyword)
+    // "Conectar X con Y" guides are not generated: the steps (menus, plans,
+    // native connectors) can't be verified without accounts, and the ones
+    // published this way were retired in Dec 2026.
+    if (/\bconectar\b/i.test(kw.keyword)) {
+      await supabase.from('keywords').update({ status: 'rejected' }).eq('id', kw.id)
+      continue
+    }
+
     if (existingSlugs.has(slug) || inFlightSlugs.has(slug)) {
       await supabase.from('keywords').update({ status: 'rejected' }).eq('id', kw.id)
       continue
