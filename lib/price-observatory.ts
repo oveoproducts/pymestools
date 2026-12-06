@@ -31,7 +31,7 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'HubSpot', category: 'CRM', checked: '2026-11-04', source: 'https://www.hubspot.es/pricing/sales',
+    tool: 'HubSpot', category: 'CRM', checked: '2026-12-06', source: 'https://www.hubspot.es/pricing/sales',
     article: { href: '/crm/hubspot-precio-y-planes-2026', label: 'Precios y planes de HubSpot' },
     rows: [
       { plan: 'Gratis', annual: '0 €', note: 'Hasta 2 usuarios' },
