@@ -38,6 +38,7 @@ export function Footer() {
               <li><Link href="/facturacion/review-holded" className="hover:text-gray-700">Review Holded</Link></li>
               <li><Link href="/precios-software-pymes" className="hover:text-gray-700">Precios verificados</Link></li>
               <li><Link href="/calculadora-coste-crm" className="hover:text-gray-700">Calculadora de coste de CRM</Link></li>
+              <li><Link href="/calculadora-coste-email-marketing" className="hover:text-gray-700">Calculadora de email marketing</Link></li>
               <li><Link href="/facturacion/verifactu-pymes-espana" className="hover:text-gray-700">Guía de VERI*FACTU</Link></li>
               <li><Link href="/crm/review-zoho-crm" className="hover:text-gray-700">Review Zoho CRM</Link></li>
             </ul>
