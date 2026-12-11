@@ -27,6 +27,7 @@ import {
   PromptBox,
 } from '@/app/components/mdx'
 import { AffiliateLink } from '@/app/components/mdx/AffiliateLink'
+import { AmazonBooks } from '@/app/components/mdx/AmazonBooks'
 
 const VALID_CATEGORIES = [
   'email-marketing',
@@ -66,6 +67,7 @@ const MDX_COMPONENTS = {
   ProsCons,
   PromptBox,
   AffiliateLink,
+  AmazonBooks,
 }
 
 interface PageProps {
