@@ -23,13 +23,18 @@ Al terminar esta guía, tendrás ActiveCampaign sincronizado con Holded: los con
 
 Esta integración se hace a través de Zapier, ya que ActiveCampaign y Holded no tienen conexión nativa directa. Necesitarás una cuenta en los tres servicios.
 
+
+<Callout type="info">
+**Qué hemos comprobado y qué no.** El 11 de diciembre de 2026 revisamos en las webs oficiales de Holded, ActiveCampaign y Zapier que la conexión se hace con Zapier, dónde se obtiene cada clave y los precios de Zapier. No hemos montado la automatización completa con cuentas reales, así que si alguna pantalla ha cambiado, sigue la ayuda oficial de cada herramienta.
+</Callout>
+
 ---
 
 ## Lo que necesitas
 
-- **Cuenta en Holded:** Cualquier plan de pago de Holded incluye acceso a la API. Verifica que tienes permisos de administrador para generar claves API.
-- **Cuenta en ActiveCampaign:** La integración funciona desde el plan **Starter** (antes llamado Lite). No requiere plan superior.
-- **Cuenta en Zapier:** El plan gratuito de Zapier permite crear este Zap si usas menos de 100 tareas/mes. Si tienes muchos contactos nuevos al mes, necesitarás el plan Starter de Zapier (desde 19,99 $/mes — consulta precio actualizado en zapier.com).
+- **Cuenta en Holded:** Necesitas poder generar una clave de API (Ajustes → API). Si no ves esa opción, consulta con Holded si tu plan y tu usuario la incluyen.
+- **Cuenta en ActiveCampaign:** La API está disponible en todos los planes, incluido **Starter**, según la ayuda oficial de ActiveCampaign.
+- **Cuenta en Zapier:** El plan gratuito de Zapier permite crear este Zap si usas menos de 100 tareas al mes. Si tienes muchos contactos nuevos al mes, necesitarás el plan Professional (desde 19,99 $/mes con pago anual y 750 tareas, comprobado en zapier.com el 11 de diciembre de 2026).
 - **Claves API de Holded y ActiveCampaign:** Las generarás durante el proceso. Se explica en los pasos.
 - **Nivel técnico necesario:** No necesitas saber programar. Si has configurado alguna integración en Zapier antes, te resultará familiar. Si es tu primera vez, sigue los pasos con calma — lleva algo más de tiempo pero es perfectamente hacible.
 
@@ -43,7 +48,7 @@ Esta integración se hace a través de Zapier, ya que ActiveCampaign y Holded no
 
 ### Paso 1: Obtén tu clave API de Holded
 
-**Qué hacer:** Entra en tu cuenta de Holded. En el menú lateral izquierdo, ve a **"Configuración"** (icono de engranaje). Dentro de Configuración, busca la sección **"Integraciones"** y haz clic en **"API"**. Haz clic en **"Generar nueva clave"** y copia el valor que aparece — es una cadena larga de letras y números.
+**Qué hacer:** Entra en tu cuenta de Holded. Ve a **"Ajustes"** y abre **"API"** (así lo indica la documentación oficial de Holded). Haz clic en **"Generar nueva clave"** y copia el valor que aparece — es una cadena larga de letras y números.
 
 **Por qué:** Zapier necesita esta clave para autenticarse en tu cuenta de Holded y leer los contactos o clientes que crees.
 
@@ -53,7 +58,7 @@ Esta integración se hace a través de Zapier, ya que ActiveCampaign y Holded no
 
 ### Paso 2: Obtén tu clave API de ActiveCampaign
 
-**Qué hacer:** Entra en ActiveCampaign. En la esquina inferior izquierda, haz clic en tu nombre de usuario o en el icono de perfil y selecciona **"My Settings"** (Ajustes). En el menú de ajustes, busca la pestaña **"Developer"**. Verás tu **URL de cuenta** y tu **API Key**. Copia ambos valores.
+**Qué hacer:** Entra en ActiveCampaign. Haz clic en **"Settings"** (el icono de engranaje) y, en el menú de ajustes de la cuenta, en **"Developer"**. Verás tu **API URL** y tu **API Key**. Copia ambos valores. Cada usuario de la cuenta tiene su propia clave: si esa persona se elimina de ActiveCampaign, la integración dejará de funcionar.
 
 **Por qué:** Zapier necesita tanto la URL como la clave para conectarse a tu instancia específica de ActiveCampaign.
 
@@ -77,7 +82,7 @@ Esta integración se hace a través de Zapier, ya que ActiveCampaign y Holded no
 
 ### Paso 4: Configura el disparador desde Holded
 
-**Qué hacer:** Haz clic en el bloque **"Trigger"**. En el buscador de aplicaciones, escribe `Holded` y selecciónalo. En **"Trigger Event"** (evento disparador), selecciona **"New Contact"** si quieres que se active al crear un contacto, o **"New Invoice"** si lo que te interesa es activar emails al facturar. Para la mayoría de casos de email marketing, elige **"New Contact"**.
+**Qué hacer:** Haz clic en el bloque **"Trigger"**. En el buscador de aplicaciones, escribe `Holded` y selecciónalo. En **"Trigger Event"** (evento disparador), selecciona **"New Contact"** si quieres que se active al crear un contacto, o **"New Sales Invoice"** si lo que te interesa es activar emails al facturar. Para la mayoría de casos de email marketing, elige **"New Contact"**.
 
 Haz clic en **"Sign in to Holded"** y pega la clave API que generaste en el Paso 1 cuando te la pida.
 

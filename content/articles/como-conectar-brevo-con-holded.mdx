@@ -27,6 +27,11 @@ El proceso completo lleva entre 20 y 30 minutos. No necesitas saber programar.
 **Brevo y Holded no tienen integración nativa directa.** La conexión se hace a través de Zapier o Make (antes Integromat). En esta guía usamos Zapier porque tiene un plan gratuito suficiente para la mayoría de pymes con menos de 100 contactos nuevos al mes.
 </Callout>
 
+
+<Callout type="info">
+**Qué hemos comprobado y qué no.** El 11 de diciembre de 2026 revisamos en las webs oficiales de Holded, Brevo y Zapier que la conexión se hace con Zapier, dónde se obtiene cada clave y los precios de Zapier. No hemos montado la automatización completa con cuentas reales, así que si alguna pantalla ha cambiado, sigue la ayuda oficial de cada herramienta.
+</Callout>
+
 ---
 
 ## Lo que necesitas
@@ -36,7 +41,7 @@ El proceso completo lleva entre 20 y 30 minutos. No necesitas saber programar.
   <AffiliateLink programSlug="brevo" articleSlug="como-conectar-brevo-con-holded" label="Crear cuenta gratuita en Brevo" />
 
 - **Cuenta en Holded:** Necesitas acceso de administrador. No funciona con permisos de solo lectura.
-- **Cuenta en Zapier:** El plan gratuito incluye hasta 100 tareas/mes y 5 Zaps activos — suficiente para este caso de uso si tu volumen de contactos nuevos es moderado.
+- **Cuenta en Zapier:** El plan gratuito incluye 100 tareas al mes y Zaps de dos pasos — suficiente para este caso de uso si tu volumen de contactos nuevos es moderado.
 - **Una lista creada en Brevo:** Antes de empezar, ten preparada al menos una lista de destino en Brevo (por ejemplo, "Clientes Holded"). Si no la tienes, créala en 2 minutos desde el panel de Brevo antes de seguir.
 - **Nivel técnico necesario:** No necesitas saber programar. Si sabes usar un formulario web y seguir instrucciones en pantalla, puedes hacer esto.
 
@@ -46,17 +51,17 @@ El proceso completo lleva entre 20 y 30 minutos. No necesitas saber programar.
 
 ### Paso 1: Obtén tu clave API de Brevo
 
-**Qué hacer:** Entra en tu cuenta de Brevo. En la esquina superior derecha, haz clic en tu nombre de usuario y selecciona `"SMTP & API"` en el menú desplegable. Dentro de esa pantalla, ve a la pestaña `"API Keys"` y haz clic en `"Generate a new API key"`. Dale un nombre descriptivo (por ejemplo, `"Zapier-Holded"`) y guarda la clave que aparece — solo se muestra una vez.
+**Qué hacer:** Entra en tu cuenta de Brevo y abre la página `"API Keys & MCP"` (Claves API y MCP). Solo el propietario de la cuenta o los usuarios con permiso de claves API pueden verla; la ayuda oficial explica cómo llegar en [Crear o eliminar una clave API](https://help.brevo.com/hc/es/articles/209467485-Crear-o-eliminar-una-clave-API). Haz clic en `"Generate a new API key"`, dale un nombre descriptivo (por ejemplo, `"Zapier-Holded"`) y elige la caducidad de la clave (Brevo permite de 7 días a 1 año): apunta la fecha, porque cuando caduque el Zap dejará de funcionar. Guarda la clave que aparece — solo se muestra una vez.
 
 **Por qué:** Zapier necesita esta clave para autenticarse con tu cuenta de Brevo y añadir contactos en tu nombre.
 
-**Qué verás:** Una cadena de texto larga que empieza por `xkeysib-`. Cópiala y guárdala en un sitio seguro (un bloc de notas, no en el chat).
+**Qué verás:** Una cadena de texto larga. Cópiala y guárdala en un sitio seguro (un bloc de notas, no en el chat).
 
 ---
 
 ### Paso 2: Obtén tu clave API de Holded
 
-**Qué hacer:** En Holded, ve a `"Ajustes"` (el icono de engranaje en el menú lateral izquierdo). Dentro de ajustes, busca la sección `"Integraciones"` y después `"API"`. Haz clic en `"Generar API Key"` si aún no tienes una creada.
+**Qué hacer:** En Holded, ve a `"Ajustes"` y abre `"API"` (así lo indica la documentación oficial de Holded). Haz clic en `"Generar nueva clave"`.
 
 **Por qué:** Zapier también necesita acceder a Holded para leer los contactos o facturas nuevas que quieras sincronizar.
 
@@ -133,7 +138,7 @@ Opcionalmente, mapea también `"First Name"` y `"Last Name"` si quieres personal
 **El Zap se desactiva solo después de unos días**
 *Síntoma:* Zapier envía un email avisando de que el Zap se ha pausado por errores repetidos.
 *Causa:* El plan gratuito de Zapier tiene límite de 100 tareas/mes. Si lo superas, el Zap se pausa automáticamente.
-*Solución:* Revisa en Zapier → `"Task History"` cuántas tareas has consumido. Si superas el límite con frecuencia, considera actualizar al plan Starter de Zapier (aprox. 20 $/mes — verifica precio actual en zapier.com) o migrar la integración a Make, que tiene un plan gratuito con 1.000 operaciones/mes.
+*Solución:* Revisa en Zapier → `"Task History"` cuántas tareas has consumido. Si superas el límite con frecuencia, considera pasar al plan Professional de Zapier (desde 19,99 $/mes con pago anual y 750 tareas, comprobado en zapier.com el 11 de diciembre de 2026) o migrar la integración a Make, que también tiene plan gratuito con límite mensual.
 
 ---
 
@@ -161,7 +166,7 @@ Si aún no tienes cuenta en Brevo, puedes empezar gratis sin tarjeta de crédito
 
 ### ¿Puedo hacer esta integración sin Zapier?
 
-Sí. Puedes usar Make (antes Integromat), que tiene un plan gratuito con 1.000 operaciones/mes — más generoso que Zapier para volúmenes bajos. El proceso es similar: creas un escenario con Holded como módulo de entrada y Brevo como módulo de salida. Si tu volumen de contactos nuevos supera los 100 al mes, Make es la alternativa más económica.
+Sí. Puedes usar Make (antes Integromat), que tiene un plan gratuito con límite mensual (consulta los créditos actuales en make.com). El proceso es similar: creas un escenario con Holded como módulo de entrada y Brevo como módulo de salida. Si tu volumen de contactos nuevos supera los 100 al mes, compara los planes de pago de Make y Zapier.
 
 ### ¿Los contactos que ya tengo en Holded se sincronizan también?
 
@@ -169,7 +174,7 @@ No. Zapier solo procesa los contactos nuevos a partir del momento en que activas
 
 ### ¿Cuánto cuesta esta integración en total?
 
-Depende de tu volumen. Si creas menos de 100 contactos nuevos al mes en Holded, el plan gratuito de Zapier es suficiente y el coste adicional es cero (solo pagas Brevo y Holded, que ya tienes). Por encima de eso, Zapier Starter cuesta aprox. 20 $/mes — consulta el precio actualizado en zapier.com, ya que cambia con frecuencia y cobra en dólares.
+Depende de tu volumen. Si creas menos de 100 contactos nuevos al mes en Holded, el plan gratuito de Zapier es suficiente y el coste adicional es cero (solo pagas Brevo y Holded, que ya tienes). Por encima de eso, el plan Professional de Zapier parte de 19,99 $/mes con pago anual (comprobado el 11 de diciembre de 2026; cobran en dólares y los precios cambian).
 
 ### ¿La integración cumple con el GDPR?
 

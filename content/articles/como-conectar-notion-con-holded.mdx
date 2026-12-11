@@ -24,13 +24,18 @@ Al terminar esta guía, tendrás Notion y Holded hablando entre sí: cuando cree
 
 Esta integración se hace a través de una herramienta intermediaria (Zapier o Make). Notion y Holded no tienen conexión directa nativa, así que necesitas uno de estos puentes.
 
+
+<Callout type="info">
+**Qué hemos comprobado y qué no.** El 11 de diciembre de 2026 revisamos en las webs oficiales de Holded y Zapier que la conexión se hace con Zapier, dónde se obtiene cada clave y los precios de Zapier. No hemos montado la automatización completa con cuentas reales, así que si alguna pantalla ha cambiado, sigue la ayuda oficial de cada herramienta.
+</Callout>
+
 ---
 
 ## Lo que necesitas
 
-- **Cuenta en Holded:** Cualquier plan de pago incluye acceso a la API. El plan gratuito de Holded tiene limitaciones — verifica en tu panel que tienes el módulo de API activo.
-- **Cuenta en Notion:** Suficiente con el plan gratuito para empezar. Si quieres automatizaciones con tu equipo, necesitarás el plan Plus (8 €/usuario/mes + IVA aproximadamente — verifica precio actual en notion.so).
-- **Cuenta en Zapier o Make:** Ambos tienen plan gratuito con limitaciones. Para automatizaciones sencillas (1 zap, menos de 100 tareas/mes), el gratuito de Zapier es suficiente para empezar.
+- **Cuenta en Holded:** necesitas poder generar una clave de API (en Ajustes → API). Si no ves esa opción, consulta con Holded si tu plan la incluye.
+- **Cuenta en Notion:** Suficiente con el plan gratuito para empezar. Si quieres trabajar con tu equipo, necesitarás un plan de pago (consulta el precio actual en notion.so).
+- **Cuenta en Zapier o Make:** Ambos tienen plan gratuito con limitaciones. El de Zapier incluye 100 tareas al mes y Zaps de dos pasos, suficiente para esta automatización (un disparador en Holded y una acción en Notion).
 - **Clave de API de Holded:** La obtienes desde tu panel de Holded. Te explico dónde en el Paso 1.
 - **Nivel técnico necesario:** No necesitas saber programar. Si sabes crear una hoja de Excel y copiar un texto, es suficiente. El único momento "técnico" es copiar una clave de API — nada más.
 
@@ -40,7 +45,7 @@ Esta integración se hace a través de una herramienta intermediaria (Zapier o M
 
 ### Paso 1: Obtén la clave de API de Holded
 
-**Qué hacer:** Entra en tu panel de Holded. En el menú lateral izquierdo, ve a "Configuración" (el icono de rueda dentada). Dentro, busca la sección "Integraciones" o "API". Haz clic en "Generar clave de API" o "Nueva clave". Copia ese texto largo y guárdalo en un lugar seguro — lo necesitarás en el Paso 3.
+**Qué hacer:** Entra en tu panel de Holded. En el menú lateral izquierdo, ve a "Configuración" (el icono de rueda dentada). Dentro, abre "API" (según la documentación oficial de Holded: Ajustes → API). Haz clic en "Generar nueva clave". Copia ese texto largo y guárdalo en un lugar seguro — lo necesitarás en el Paso 3.
 
 **Por qué:** Esta clave es la contraseña que permite a Zapier o Make acceder a tu cuenta de Holded en tu nombre. Sin ella, la conexión es imposible.
 
@@ -76,9 +81,9 @@ Esta integración se hace a través de una herramienta intermediaria (Zapier o M
 
 ### Paso 4: Elige el evento que activa la sincronización
 
-**Qué hacer:** Con Holded como Trigger, Zapier te preguntará "Trigger Event" (evento disparador). Las opciones más útiles para una pyme son: `"New Contact"` (nuevo contacto/cliente), `"New Invoice"` (nueva factura) o `"New Sale"` (nueva venta). Selecciona `"New Contact"` para este ejemplo. Haz clic en "Continue" y luego en "Test trigger" — Zapier cargará un contacto real de tu Holded para confirmar que la conexión funciona.
+**Qué hacer:** Con Holded como Trigger, Zapier te preguntará "Trigger Event" (evento disparador). Las opciones más útiles para una pyme son: `"New Contact"` (nuevo contacto/cliente), `"New Sales Invoice"` (nueva factura de venta) o `"New Sales Order"` (nuevo pedido de venta). Selecciona `"New Contact"` para este ejemplo. Haz clic en "Continue" y luego en "Test trigger" — Zapier cargará un contacto real de tu Holded para confirmar que la conexión funciona.
 
-**Por qué:** Tienes que decirle a Zapier exactamente qué evento de Holded quieres vigilar. Si seleccionas "New Invoice", la automatización solo se activará cuando crees facturas — no cuando añadas clientes.
+**Por qué:** Tienes que decirle a Zapier exactamente qué evento de Holded quieres vigilar. Si seleccionas "New Sales Invoice", la automatización solo se activará cuando crees facturas — no cuando añadas clientes.
 
 **Qué verás:** Una tabla con datos reales de tu Holded (nombre, email, etc. del último contacto creado). Si la tabla está vacía, crea un contacto de prueba en Holded y vuelve a hacer el test.
 
@@ -119,7 +124,7 @@ Esta integración se hace a través de una herramienta intermediaria (Zapier o M
 **La clave de API de Holded da error de autenticación**
 *Síntoma:* Zapier muestra "Authentication failed" o "Invalid API key" al intentar conectar Holded.
 *Causa:* La clave se ha copiado mal (con un espacio extra al principio o al final) o ha caducado porque se generó una nueva clave desde Holded y la antigua quedó invalidada.
-*Solución:* Ve a Holded → Configuración → API y genera una clave nueva. Cópiala directamente con Ctrl+C desde el navegador, sin seleccionar espacios adicionales. Pégala en Zapier y vuelve a hacer el test.
+*Solución:* Ve a Holded → Ajustes → API y genera una clave nueva. Cópiala directamente con Ctrl+C desde el navegador, sin seleccionar espacios adicionales. Pégala en Zapier y vuelve a hacer el test.
 
 ---
 
@@ -159,15 +164,15 @@ Si aún no tienes cuenta en Notion, puedes empezar gratis y añadir el plan de p
 
 ### ¿Se puede conectar Notion con Holded sin Zapier?
 
-Técnicamente sí, usando la API de ambas herramientas y un desarrollador que programe la conexión. En la práctica, para una pyme sin equipo técnico, Zapier o Make son la opción más rápida y mantenible. Make tiene un plan gratuito con 1.000 operaciones/mes, que puede ser suficiente si solo sincronizas clientes nuevos.
+Técnicamente sí, usando la API de ambas herramientas y un desarrollador que programe la conexión. En la práctica, para una pyme sin equipo técnico, Zapier o Make son la opción más rápida y mantenible. Make tiene un plan gratuito con un límite mensual (consulta los créditos actuales en make.com), que puede ser suficiente si solo sincronizas clientes nuevos.
 
 ### ¿Cuánto cuesta esta integración?
 
-El plan gratuito de Zapier permite 5 Zaps activos y 100 tareas/mes. Si añades menos de 100 clientes al mes en Holded, no necesitas pagar nada en Zapier. Si superas ese límite, el plan Starter de Zapier cuesta aproximadamente 19,99 $/mes (verifica el precio actual en zapier.com — cobran en dólares). Notion tiene plan gratuito suficiente para este uso.
+El plan gratuito de Zapier permite 100 tareas al mes. Si añades menos de 100 clientes al mes en Holded, no necesitas pagar nada en Zapier. Si superas ese límite, el plan Professional de Zapier parte de 19,99 $/mes con pago anual y 750 tareas (comprobado en zapier.com el 11 de diciembre de 2026; cobran en dólares). Notion tiene plan gratuito suficiente para este uso.
 
 ### ¿Los datos se sincronizan en tiempo real?
 
-En el plan gratuito de Zapier, la sincronización puede tardar hasta 15 minutos en ejecutarse. En planes de pago, la frecuencia de comprobación es de 1-2 minutos. Para la mayoría de pymes, 15 minutos de retraso es perfectamente aceptable.
+No es instantáneo: Zapier comprueba si hay datos nuevos cada cierto tiempo, y en los planes de pago esa comprobación es más frecuente que en el gratuito (consulta los tiempos actuales en zapier.com). Para la mayoría de pymes, un pequeño retraso es perfectamente aceptable.
 
 ### ¿Qué pasa si cambio un dato en Holded — se actualiza en Notion?
 
