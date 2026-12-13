@@ -44,7 +44,7 @@ export async function AffiliateLink({ programSlug, articleSlug, label }: Props) 
           </p>
           <p className="text-sm text-gray-500">
             {isAffiliate
-              ? 'Sin permanencia · Cancela cuando quieras · Plan gratuito disponible'
+              ? 'Enlace de afiliado · Consulta precios y condiciones en la web oficial'
               : 'Visita la web oficial para ver precios y planes actualizados'}
           </p>
         </div>
