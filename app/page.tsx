@@ -89,6 +89,35 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* Prompts */}
+      <section className="border-b border-gray-100 bg-gradient-to-br from-blue-50 to-indigo-50">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8">
+          <h2 className="text-xl font-bold text-gray-900 mb-1">Prompts de ChatGPT para tu negocio</h2>
+          <p className="text-sm text-gray-600 mb-4 max-w-2xl">
+            Listos para copiar y pegar. Gratis y sin registro.
+          </p>
+          <div className="flex flex-wrap gap-2 mb-5">
+            {[
+              ['Ventas', 'prompts-chatgpt-ventas-pymes'],
+              ['Atención al cliente', 'prompts-chatgpt-atencion-cliente-pymes'],
+              ['Administración y facturación', 'prompts-chatgpt-administracion-facturacion-autonomos'],
+              ['Restaurantes', 'prompts-chatgpt-restaurantes-hosteleria'],
+              ['Tiendas', 'prompts-chatgpt-tiendas-comercio'],
+              ['Inmobiliarias', 'prompts-chatgpt-inmobiliarias'],
+              ['Despachos y asesorías', 'prompts-chatgpt-despachos-asesorias'],
+              ['Clínicas', 'prompts-chatgpt-clinicas-salud'],
+            ].map(([label, slug]) => (
+              <Link key={slug} href={`/prompts/${slug}`} className="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-sm text-gray-700 hover:border-blue-400 hover:text-blue-700">
+                {label}
+              </Link>
+            ))}
+          </div>
+          <Link href="/prompts" className="inline-flex items-center px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-colors text-sm">
+            Acceder a todos los prompts
+          </Link>
+        </div>
+      </section>
+
       {/* Stats */}
       <section className="border-b border-gray-100 bg-gray-50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-6">
@@ -148,7 +177,7 @@ export default async function HomePage() {
               <Link
                 key={tool.slug}
                 href={`/${tool.slug}`}
-                className="bg-white rounded-xl border border-gray-200 hover:border-blue-300 hover:shadow-sm transition-all p-4 flex items-center justify-between gap-3 group"
+                className="bg-white rounded-xl border border-gray-200 hover:border-blue-300 hover:shadow-sm transition-all p-4 flex flex-wrap items-center justify-between gap-2 group"
               >
                 <span className="font-semibold text-gray-900 text-sm group-hover:text-blue-600 transition-colors">
                   {tool.name}
