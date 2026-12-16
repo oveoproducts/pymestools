@@ -1,3 +1,6 @@
+'use client'
+
+import { trackAffiliateClick } from '@/lib/analytics'
 import { amazonBookUrl } from '@/lib/amazon'
 
 interface Book {
@@ -27,6 +30,7 @@ export function AmazonBooks({ books, heading = 'Libros recomendados' }: Props) {
               rel="sponsored nofollow noopener noreferrer"
               target="_blank"
               data-affiliate="amazon"
+              onClick={() => trackAffiliateClick('amazon', amazonBookUrl(b.title, b.author), b.title)}
               className="font-semibold text-blue-700 hover:underline"
             >
               {b.title}
