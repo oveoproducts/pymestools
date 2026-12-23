@@ -1,5 +1,5 @@
 ---
-title: "Prompts de ChatGPT para administración y facturación de autónomos: 7"
+title: "7 prompts de ChatGPT para administración y facturación de autónomos"
 slug: "prompts-chatgpt-administracion-facturacion-autonomos"
 category: "prompts"
 description: "7 prompts de ChatGPT para la administración de un autónomo o pyme: reclamar impagos, pedir documentación, consultas a la gestoría y presupuestos, con avisos legales."
@@ -39,7 +39,17 @@ Un asistente de IA puede equivocarse con normas fiscales y laborales, que cambia
 
 <AffiliateLink programSlug="quipu" articleSlug="prompts-chatgpt-administracion-facturacion-autonomos" label="Ver Quipu" />
 
-## Cobros
+**En esta página:** [Cobros](#cobros) · [Gestoría y documentación](#gestoria) · [Organización](#organizacion) · [VERI\*FACTU](#verifactu) · [Preguntas frecuentes](#preguntas)
+
+## Antes y después
+
+**Flojo:** "Escribe un email para que me paguen una factura." No dice quién es el cliente, cuánto se ha retrasado ni qué tono quieres, así que el asistente rellena los huecos a su manera.
+
+**Mejor:** "Redacta un recordatorio amable de máximo 80 palabras para un cliente habitual. La factura [Nº] venció hace 7 días. No cites leyes ni menciones intereses." Da contexto, límite de extensión y lo que no debe hacer.
+
+<h2 id="cobros">Cobros</h2>
+
+Funcionan porque fijan el momento de cada aviso, un máximo de palabras y lo que está prohibido decir. Así evitas amenazas o datos legales inventados.
 
 <PromptBox
   title="1. Tres emails para reclamar una factura impagada"
@@ -50,13 +60,23 @@ Un asistente de IA puede equivocarse con normas fiscales y laborales, que cambia
   toolNote="para ver qué facturas están vencidas sin llevarlo en una hoja de cálculo"
 />
 
+**Ejemplo de respuesta** (generado con Claude con datos inventados; tu asistente dará un texto distinto):
+
+> **Recordatorio (7 días):** Hola, Marta. Te escribo porque la factura 2026-041, con vencimiento el 10 de diciembre, figura pendiente. ¿Puedes revisarlo? Si ya la has pagado, ignora este mensaje. Gracias.
+>
+> **Segundo aviso (21 días):** Hola, Marta. La factura 2026-041 sigue sin abonarse tres semanas después de su vencimiento. Necesito el pago o una fecha concreta antes del viernes. Gracias.
+>
+> **Último aviso:** Hola, Marta. No he recibido el pago de la factura 2026-041 ni una fecha prevista. Si no queda resuelto en siete días, pasaré la reclamación a un tercero. Prefiero que lo cerremos entre nosotros.
+
 <PromptBox
   title="2. Condiciones de pago claras en un presupuesto"
   prompt={`Redacta el apartado de condiciones de pago de un presupuesto de [SERVICIO]. Condiciones reales: [PORCENTAJE POR ADELANTADO], el resto a [DÍAS] días, por transferencia a [FORMA DE PAGO]. Precios con "+ IVA". Frases claras y cortas, sin lenguaje jurídico. Añade una frase sobre qué ocurre si el cliente pide cambios fuera del alcance.`}
   check="Que no contradiga tus condiciones habituales ni lo que consta en tu contrato. No es un texto legal."
 />
 
-## Gestoría y documentación
+<h2 id="gestoria">Gestoría y documentación</h2>
+
+Funcionan porque piden preparar la pregunta o el mensaje, no contestar la duda fiscal.
 
 <PromptBox
   title="3. Pedir documentación a un cliente sin perseguirlo"
@@ -70,13 +90,28 @@ Un asistente de IA puede equivocarse con normas fiscales y laborales, que cambia
   check="Que preguntas lo que de verdad necesitas saber. Cuanto más concreta, mejor la respuesta."
 />
 
+**Ejemplo de respuesta** (generado con Claude con datos inventados; tu asistente dará un texto distinto):
+
+> **Asunto:** Consulta sobre facturación a un cliente de otro país de la UE
+>
+> Hola. Soy autónomo y me dedico al diseño gráfico. Voy a empezar a trabajar para una empresa de Francia y quiero facturarle bien desde la primera vez.
+>
+> 1. ¿Cómo debo emitir la factura en este caso?
+> 2. ¿Qué datos del cliente tengo que pedirle?
+> 3. ¿Tengo que hacer algún alta o trámite antes?
+> 4. ¿Cambia algo en mis declaraciones?
+>
+> Te adjunto el presupuesto aceptado y los datos fiscales que me ha enviado el cliente. Gracias.
+
 <PromptBox
   title="5. Resumir un hilo largo con la gestoría"
   prompt={`Te pego un hilo de emails con mi gestoría, con datos personales cambiados por marcadores: [PEGA EL HILO]. Resúmelo en: 1) decisiones tomadas, 2) lo que me piden a mí y para cuándo, 3) lo que queda pendiente de ellos, 4) dudas que debería aclarar. Si algo no está claro, escribe "REVISAR" en lugar de suponer.`}
   check="Compara las fechas con el hilo original. Un plazo mal resumido puede salirte caro."
 />
 
-## Organización
+<h2 id="organizacion">Organización</h2>
+
+Funcionan porque acotan la tarea a ordenar y redactar, y dejan fechas e impuestos fuera.
 
 <PromptBox
   title="6. Checklist de cierre de trimestre (para revisar con tu gestoría)"
@@ -90,13 +125,15 @@ Un asistente de IA puede equivocarse con normas fiscales y laborales, que cambia
   check="Que el concepto describe exactamente lo que se hizo y coincide con el presupuesto."
 />
 
-## ¿Qué pasa con VERI*FACTU?
+<h2 id="verifactu">¿Qué pasa con VERI*FACTU?</h2>
 
 Si facturas desde un Excel o desde un programa que no te ha hablado de VERI*FACTU, conviene que lo revises ya. Según la AEAT, empresas y autónomos deben usar un sistema adaptado antes del **6 de octubre de 2028**. ChatGPT no emite facturas válidas ni cumple este requisito: lo hace tu programa de facturación.
 
 Tenemos una [guía de VERI*FACTU para pymes](/facturacion/verifactu-pymes-espana), el [análisis de Quipu](/facturacion/quipu-review-espanol-pymes) y la [comparativa de software de facturación](/facturacion/mejores-software-facturacion-pymes).
 
 <AffiliateLink programSlug="quipu" articleSlug="prompts-chatgpt-administracion-facturacion-autonomos" label="Ver Quipu" />
+
+<a id="preguntas"></a>
 
 ## Preguntas frecuentes
 

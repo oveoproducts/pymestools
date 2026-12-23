@@ -1,5 +1,5 @@
 ---
-title: "Prompts de ChatGPT para despachos y asesorías: 7 prompts"
+title: "7 prompts de ChatGPT para despachos y asesorías"
 slug: "prompts-chatgpt-despachos-asesorias"
 category: "prompts"
 description: "7 prompts de ChatGPT en español para gestorías, asesorías y despachos: pedir documentación, explicar conceptos a clientes, honorarios, onboarding y reclamar pagos, con qué revisar."
@@ -39,13 +39,37 @@ Los datos de tus clientes están protegidos por el secreto profesional y por la 
 
 <AffiliateLink programSlug="zoho-crm" articleSlug="prompts-chatgpt-despachos-asesorias" label="Probar Zoho CRM gratis" />
 
-## Comunicación con clientes
+**En esta página:** [Comunicación con clientes](#comunicacion) · [Honorarios y relación](#honorarios) · [Organización](#organizacion) · [Preguntas frecuentes](#preguntas)
+
+## Antes y después
+
+**Flojo:** "Pide a un cliente la documentación que falta." El asistente no sabe qué documentos, para cuándo ni por qué, y suele devolver un texto genérico.
+
+**Mejor:** "Email de máximo 120 palabras a un cliente autónomo para pedir [LISTA] antes de [FECHA], explicando en una frase el motivo y cómo enviarlo." La lista, el plazo y el motivo son lo que hace que el cliente responda.
+
+<h2 id="comunicacion">Comunicación con clientes</h2>
+
+Funcionan porque definen el destinatario, la extensión y qué datos no debe añadir el asistente.
 
 <PromptBox
   title="1. Email para pedir documentación pendiente"
   prompt={`Soy [CARGO] de un despacho de [TIPO: gestoría, asesoría laboral, abogados] en [CIUDAD]. Redacta un email de máximo 120 palabras para pedir a un cliente [TIPO DE CLIENTE: autónomo, pyme] esta documentación: [LISTA CONCRETA]. Necesitamos recibirla antes de [FECHA] porque [MOTIVO REAL]. Tono cordial, con la lista numerada, una frase que explique por qué es necesaria y cómo enviarla de forma segura por [CANAL SEGURO]. No amenaces con consecuencias que no consten.`}
   check="Que el motivo y la fecha sean ciertos y que el canal que indicas sea seguro para documentos sensibles."
 />
+
+**Ejemplo de respuesta** (generado con Claude con datos inventados; tu asistente dará un texto distinto):
+
+> **Asunto:** Documentación pendiente antes del 15 de enero
+>
+> Hola, Javier. Para preparar el cierre del trimestre necesitamos que nos envíes:
+>
+> 1. Facturas emitidas.
+> 2. Facturas de gastos.
+> 3. Extractos bancarios del periodo.
+>
+> Las necesitamos antes del 15 de enero para revisarlas con margen. Súbelas a la carpeta segura que te hemos compartido; evita mandarlas por WhatsApp.
+>
+> Si alguna te da problemas, dinos cuál y lo vemos. Un saludo.
 
 <PromptBox
   title="2. Explicar un concepto a un cliente sin formación"
@@ -59,7 +83,9 @@ Los datos de tus clientes están protegidos por el secreto profesional y por la 
   check="Confirma la fecha y las condiciones del trámite en la fuente oficial antes de enviar el aviso."
 />
 
-## Honorarios y relación
+<h2 id="honorarios">Honorarios y relación</h2>
+
+Funcionan porque obligan a escribir lo que incluye y lo que no, y a no prometer lo que no vas a hacer.
 
 <PromptBox
   title="4. Propuesta de honorarios clara"
@@ -73,7 +99,9 @@ Los datos de tus clientes están protegidos por el secreto profesional y por la 
   check="Que la acción que anuncias en el último aviso sea real. Una amenaza vacía te resta credibilidad."
 />
 
-## Organización
+<h2 id="organizacion">Organización</h2>
+
+Funcionan porque piden roles, plazos y marcas de revisión, en lugar de un texto general.
 
 <PromptBox
   title="6. Proceso de alta de un cliente nuevo"
@@ -90,6 +118,17 @@ Los datos de tus clientes están protegidos por el secreto profesional y por la 
   check="Que las cifras y obligaciones que cuentes en la reunión las hayas verificado tú."
 />
 
+**Ejemplo de respuesta** (generado con Claude con datos inventados; tu asistente dará un texto distinto):
+
+> **Reunión anual (45 minutos)**
+>
+> - 0-10 min: repaso del año con los datos aportados.
+> - 10-25 min: plazos y obligaciones del próximo año [a completar por el despacho].
+> - 25-35 min: dudas del cliente.
+> - 35-45 min: próximos pasos, con responsable y fecha.
+>
+> **Para pensar antes de venir:** ¿Prevés algún cambio en tu actividad? ¿Qué trámite te ha dado más problemas este año? ¿Vas a contratar o a hacer alguna inversión importante?
+
 <AffiliateLink programSlug="zoho-crm" articleSlug="prompts-chatgpt-despachos-asesorias" label="Probar Zoho CRM gratis" />
 
 ## Cuándo un prompt no basta
@@ -105,6 +144,8 @@ Los datos de tus clientes están protegidos por el secreto profesional y por la 
 - [Prompts de ChatGPT para pymes: la guía principal](/prompts/prompts-chatgpt-para-pymes)
 - [Prompts de ChatGPT para administración y facturación](/prompts/prompts-chatgpt-administracion-facturacion-autonomos)
 - [Zoho CRM para despachos y asesorías](/crm/zoho-crm-para-despachos-y-asesorias)
+
+<a id="preguntas"></a>
 
 ## Preguntas frecuentes
 

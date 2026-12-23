@@ -25,6 +25,7 @@ import {
   PriceTable,
   ProsCons,
   PromptBox,
+  YouTube,
 } from '@/app/components/mdx'
 import { AffiliateLink } from '@/app/components/mdx/AffiliateLink'
 import { AmazonBooks } from '@/app/components/mdx/AmazonBooks'
@@ -66,6 +67,7 @@ const MDX_COMPONENTS = {
   PriceTable,
   ProsCons,
   PromptBox,
+  YouTube,
   AffiliateLink,
   AmazonBooks,
 }
