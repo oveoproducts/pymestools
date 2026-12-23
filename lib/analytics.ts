@@ -92,3 +92,14 @@ export function trackDownload(file: string): void {
     // never throw from analytics
   }
 }
+
+/** Cuestionario de /recomiendame: cuántos lo empiezan y cuántos lo terminan. */
+export function trackRecommender(step: 'start' | 'complete', choice: string): void {
+  try {
+    if (typeof window === 'undefined') return
+    if (typeof window.gtag !== 'function') return
+    window.gtag('event', `recommender_${step}`, { event_category: 'engagement', event_label: choice })
+  } catch {
+    // never throw from analytics
+  }
+}

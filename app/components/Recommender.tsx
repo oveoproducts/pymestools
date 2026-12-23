@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
+import { trackRecommender } from '@/lib/analytics'
 
 type Problem = 'crm' | 'email' | 'facturacion' | 'rrhh' | 'automatizacion' | 'proyectos'
 
@@ -137,7 +138,7 @@ export function Recommender() {
           {PROBLEMS.map(p => (
             <button
               key={p.id}
-              onClick={() => { setProblem(p.id); setStep(1) }}
+              onClick={() => { trackRecommender('start', p.id); setProblem(p.id); setStep(1) }}
               className="flex items-start gap-4 p-4 rounded-xl border-2 border-gray-200 hover:border-blue-400 hover:bg-blue-50 transition-all text-left group"
             >
               <span className="text-2xl shrink-0 mt-0.5">{p.icon}</span>
@@ -163,7 +164,7 @@ export function Recommender() {
           {followup.options.map(opt => (
             <button
               key={opt.id}
-              onClick={() => { setAnswer(opt.id); setStep(2) }}
+              onClick={() => { trackRecommender('complete', `${problem}:${opt.id}`); setAnswer(opt.id); setStep(2) }}
               className="flex items-center gap-3 p-4 rounded-xl border-2 border-gray-200 hover:border-blue-400 hover:bg-blue-50 transition-all text-left group"
             >
               <span className="font-medium text-gray-900 text-sm group-hover:text-blue-700">{opt.text}</span>

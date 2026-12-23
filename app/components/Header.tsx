@@ -16,14 +16,14 @@ export function Header() {
             <Link href="/comparativas" className="hover:text-gray-900">Comparativas</Link>
             <Link href="/prompts" className="hover:text-gray-900">Prompts</Link>
             <Link href="/recomiendame" className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-3 py-1.5 rounded-lg transition-colors">
-              ¿Qué necesito?
+              Encuentra tu herramienta
             </Link>
           </nav>
           <div className="sm:hidden">
             <nav className="flex items-center gap-2.5 text-xs text-gray-600 whitespace-nowrap">
               <Link href="/prompts" className="hover:text-gray-900">Prompts</Link>
               <Link href="/recomiendame" className="bg-blue-600 text-white font-semibold px-2.5 py-1 rounded-lg">
-                ¿Qué necesito?
+                <span className="max-[359px]:hidden">Encuentra </span><span className="min-[360px]:hidden">Buscar </span>tu herramienta
               </Link>
             </nav>
           </div>
