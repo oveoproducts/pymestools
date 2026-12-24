@@ -77,7 +77,7 @@ export default function SobreNosotrosPage() {
             Cada herramienta que publicamos pasa por un proceso de análisis que incluye:
           </p>
           <ul>
-            <li><strong>Prueba real del producto</strong> — usamos planes de prueba o versiones gratuitas para evaluar la experiencia de usuario real.</li>
+            <li><strong>Documentación y fuentes oficiales</strong> — nos basamos en lo que publica cada proveedor. No probamos a fondo todas las herramientas ni todas sus funciones (<a href="/como-verificamos-los-precios">cómo lo verificamos</a>).</li>
             <li><strong>Precios verificados</strong> — comprobamos los precios directamente en las webs oficiales antes de publicar y actualizamos cuando cambian.</li>
             <li><strong>Perspectiva española</strong> — valoramos especialmente el soporte en español, la adaptación al marco legal español (Verifactu, facturación electrónica, GDPR/LOPDGDD) y la atención al cliente local.</li>
             <li><strong>Comparativa honesta</strong> — incluimos los contras reales y recomendamos alternativas cuando la herramienta no encaja para ciertos perfiles.</li>
