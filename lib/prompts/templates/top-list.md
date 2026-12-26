@@ -69,7 +69,7 @@ Para incluir una herramienta en esta lista, debe cumplir estos criterios:
 
 4. **[Criterio 4 — ej: Sin contrato trampa]:** [Explicación concreta. Ej: "Hemos penalizado herramientas que obligan a contrato anual sin ofrecer un periodo de prueba real."]
 
-5. **[Criterio 5 — ej: Probadas o verificadas]:** [Explicación concreta. Ej: "Solo incluimos herramientas que hemos probado directamente o analizado en profundidad. No incluimos ninguna solo porque tenga afiliado activo."]
+5. **[Criterio 5 — ej: Analizadas con fuentes oficiales]:** [Explicación concreta. Ej: "Solo incluimos herramientas que hemos analizado según su documentación y precios oficiales. No incluimos ninguna solo porque tenga afiliado activo." No afirmes que hemos probado o utilizado una herramienta.]
 ```
 
 **Instrucciones:**
