@@ -30,6 +30,7 @@ const AREAS = [
   { icon: '🤝', label: 'Ventas', text: 'Seguimiento de leads, propuestas y correos a clientes.', slug: 'prompts-chatgpt-ventas-pymes' },
   { icon: '🎧', label: 'Atención al cliente', text: 'Respuestas tipo, FAQ y guiones de chatbot.', slug: 'prompts-chatgpt-atencion-cliente-pymes' },
   { icon: '🧾', label: 'Administración', text: 'Impagos, presupuestos y comunicaciones con la gestoría.', slug: 'prompts-chatgpt-administracion-facturacion-autonomos' },
+  { icon: '💶', label: 'Facturas impagadas', text: 'Recordatorios, llamadas, plan de pagos y último aviso.', slug: 'prompts-chatgpt-reclamar-facturas-impagadas' },
   { icon: '📧', label: 'Email marketing', text: 'Asuntos, secuencias de bienvenida y newsletters.', slug: 'prompts-chatgpt-email-marketing-pymes' },
   { icon: '📣', label: 'Marketing y reseñas', text: 'Reseñas de Google, redes sociales, ficha de empresa y textos web.', slug: 'prompts-chatgpt-marketing-resenas-redes-pymes' },
   { icon: '👥', label: 'Recursos humanos', text: 'Ofertas de empleo, entrevistas, onboarding y comunicados internos.', slug: 'prompts-chatgpt-recursos-humanos-pymes' },
@@ -41,6 +42,9 @@ const SECTORS = [
   { icon: '🛍️', label: 'Tiendas y ecommerce', text: 'Fichas de producto, devoluciones, envíos y carrito abandonado.', slug: 'prompts-chatgpt-tiendas-comercio' },
   { icon: '🏠', label: 'Inmobiliarias', text: 'Anuncios, captación, compradores y seguimiento de visitas.', slug: 'prompts-chatgpt-inmobiliarias' },
   { icon: '⚖️', label: 'Despachos y asesorías', text: 'Documentación, explicaciones a clientes, honorarios y altas.', slug: 'prompts-chatgpt-despachos-asesorias' },
+  { icon: '🔨', label: 'Reformas y construcción', text: 'Presupuestos, cambios de obra, retrasos y reseñas.', slug: 'prompts-chatgpt-reformas-construccion' },
+  { icon: '🔧', label: 'Talleres mecánicos', text: 'Averías explicadas, autorizaciones, avisos y revisiones.', slug: 'prompts-chatgpt-talleres-mecanicos' },
+  { icon: '✂️', label: 'Peluquerías y estética', text: 'Citas, cancelaciones, redes y reseñas.', slug: 'prompts-chatgpt-peluquerias-estetica' },
   { icon: '🩺', label: 'Clínicas y salud', text: 'Citas, cancelaciones y reseñas, sin datos de pacientes.', slug: 'prompts-chatgpt-clinicas-salud' },
 ]
 
@@ -178,7 +182,7 @@ export default async function PromptsHubPage() {
       <section aria-labelledby="descargas" className="mb-12 rounded-xl border border-blue-200 bg-blue-50 p-6">
         <h2 id="descargas" className="text-xl font-bold text-gray-900 mb-2">Llévate la biblioteca completa</h2>
         <p className="text-gray-700 mb-4 max-w-2xl">
-          Los 97 prompts en PDF imprimible y en hoja de cálculo, con la fórmula y un checklist para revisar cada respuesta.
+          Los 121 prompts en PDF imprimible y en hoja de cálculo, con la fórmula y un checklist para revisar cada respuesta.
         </p>
         <div className="flex flex-wrap gap-3">
           <Link href="/prompts/descargar" className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white no-underline hover:bg-blue-700">

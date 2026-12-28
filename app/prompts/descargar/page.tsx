@@ -4,9 +4,9 @@ import brand from '@/data/brand.json'
 import { brandedTitle } from '@/lib/seo/meta-title'
 import { DownloadForm } from './DownloadForm'
 
-const TITLE = 'Descarga gratis: biblioteca de 97 prompts para pymes (PDF y Excel)'
+const TITLE = 'Descarga gratis: biblioteca de 121 prompts para pymes (PDF y Excel)'
 const DESCRIPTION =
-  'Biblioteca de 97 prompts de ChatGPT en español para pymes y autónomos, en PDF y hoja de cálculo, con la fórmula de cinco partes y un checklist para revisar cada respuesta.'
+  'Biblioteca de 121 prompts de ChatGPT en español para pymes y autónomos, en PDF y hoja de cálculo, con la fórmula de cinco partes y un checklist para revisar cada respuesta.'
 
 export const metadata: Metadata = {
   title: brandedTitle(TITLE),
@@ -23,7 +23,7 @@ export default function DescargarPage() {
           Biblioteca de prompts para pymes, para descargar
         </h1>
         <p className="text-lg text-gray-600">
-          Los 97 prompts de nuestras 13 guías en un solo archivo, listos para tener a mano y compartir
+          Los 121 prompts de nuestras 17 guías en un solo archivo, listos para tener a mano y compartir
           con tu equipo. Gratis.
         </p>
       </header>
@@ -33,7 +33,7 @@ export default function DescargarPage() {
         <ul className="list-disc pl-5 space-y-1 text-gray-700">
           <li>La fórmula de cinco partes para escribir cualquier prompt.</li>
           <li>Un checklist para revisar la respuesta antes de enviarla o publicarla.</li>
-          <li>97 prompts de ventas, atención al cliente, administración, marketing, RR. HH., operaciones y 5 sectores, cada uno con qué revisar.</li>
+          <li>121 prompts de ventas, atención al cliente, administración, marketing, RR. HH., operaciones y 8 sectores, cada uno con qué revisar.</li>
           <li>Una versión PDF para imprimir y una hoja de cálculo para filtrar por guía.</li>
         </ul>
         <p className="mt-3 text-sm text-gray-600">

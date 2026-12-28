@@ -89,7 +89,7 @@ ul{margin:4px 0 4px 18px;padding:0}li{margin:2px 0}
 .foot{margin-top:24px;font-size:9pt;color:#6b7280}
 </style></head><body>
 <h1>Biblioteca de prompts para pymes</h1>
-<div class="sub">PymesTools · ${rows.length} prompts en ${byGuide.size} guías · Edición noviembre 2026</div>
+<div class="sub">PymesTools · ${rows.length} prompts en ${byGuide.size} guías · Edición diciembre 2026</div>
 
 <h2>La fórmula de cinco partes</h2>
 <table><tr><th>Parte</th><th>Qué pones</th><th>Ejemplo</th></tr>

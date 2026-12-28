@@ -5,8 +5,8 @@ import Link from 'next/link'
 import { trackNewsletterSignup, trackDownload } from '@/lib/analytics'
 
 const FILES = [
-  { href: '/descargas/biblioteca-prompts-pymes.pdf', label: 'PDF imprimible (24 páginas)', desc: 'Fórmula, checklist de revisión y los 97 prompts con qué revisar en cada uno.' },
-  { href: '/descargas/biblioteca-prompts-pymes.csv', label: 'Hoja de cálculo (CSV)', desc: 'Los 97 prompts para abrir en Excel o Google Sheets y filtrar por guía.' },
+  { href: '/descargas/biblioteca-prompts-pymes.pdf', label: 'PDF imprimible (28 páginas)', desc: 'Fórmula, checklist de revisión y los 121 prompts con qué revisar en cada uno.' },
+  { href: '/descargas/biblioteca-prompts-pymes.csv', label: 'Hoja de cálculo (CSV)', desc: 'Los 121 prompts para abrir en Excel o Google Sheets y filtrar por guía.' },
 ]
 
 export function DownloadForm() {

@@ -69,7 +69,7 @@ export function SurveyForm() {
       <div className="rounded-xl border border-green-200 bg-green-50 p-6">
         <p className="font-semibold text-gray-900">¡Gracias por contestar!</p>
         <p className="mt-1 text-gray-700 text-sm">
-          Tu respuesta ya cuenta en los resultados de arriba. Mientras, puedes llevarte la <Link className="text-blue-700 underline" href="/prompts/descargar">biblioteca de 97 prompts</Link> gratis.
+          Tu respuesta ya cuenta en los resultados de arriba. Mientras, puedes llevarte la <Link className="text-blue-700 underline" href="/prompts/descargar">biblioteca de 121 prompts</Link> gratis.
         </p>
       </div>
     )

@@ -1,0 +1,102 @@
+---
+title: "6 prompts de ChatGPT para talleres mecánicos"
+slug: "prompts-chatgpt-talleres-mecanicos"
+category: "prompts"
+description: "6 prompts de ChatGPT para talleres: explicar averías, pedir autorización, avisar de recogida, recordar revisiones y responder reseñas, con qué revisar."
+type: "how-to"
+publishedAt: "2026-12-28T12:00:00.000Z"
+updatedAt: "2026-12-28T12:00:00.000Z"
+tools: ["quipu"]
+keywords:
+  primary: "prompts chatgpt taller mecánico"
+  secondary:
+    - "chatgpt para talleres"
+    - "mensaje a cliente del taller"
+    - "responder reseña taller"
+status: "published"
+author: "Equipo PymesTools"
+readingTime: "6 min"
+qualityScore: null
+meta_title: "Prompts de ChatGPT para talleres mecánicos (2026)"
+meta_description: "6 prompts de ChatGPT para talleres: explicar averías, pedir autorización, avisar de recogida, recordar revisiones y responder reseñas, con qué revisar."
+---
+
+En un taller, el problema rara vez es escribir mucho: es explicar una avería a alguien que no sabe de mecánica, con el coche en el elevador y el teléfono sonando. Ahí un borrador rápido ayuda.
+
+La fórmula común está en la [guía principal de prompts para pymes](/prompts/prompts-chatgpt-para-pymes).
+
+## Resumen rápido
+
+- **Para qué sirve:** explicar trabajos con palabras sencillas y preparar avisos, recordatorios y respuestas.
+- **Para qué no sirve:** diagnosticar averías, dar tiempos de reparación ni fijar garantías.
+- **Datos:** no pegues datos personales de clientes. Usa marcadores como [CLIENTE] y completa lo real fuera del asistente.
+
+<Callout type="warning">
+El diagnóstico es tuyo. Sobre presupuestos, autorizaciones y garantías hay normas específicas para talleres: confírmalas con tu asociación o tu gestoría.
+</Callout>
+
+<AffiliateLink programSlug="quipu" articleSlug="prompts-chatgpt-talleres-mecanicos" label="Ver Quipu" />
+
+## Con el coche en el taller
+
+Traducen lo técnico sin alarmar.
+
+<PromptBox
+  title="1. Explicar una avería a un cliente"
+  prompt={`Explica a un cliente sin conocimientos de mecánica esta avería: [DIAGNÓSTICO]. Qué pieza es, para qué sirve, qué puede pasar si no se cambia según lo que te indico: [RIESGO]. Máximo 100 palabras, sin exagerar.`}
+  check="Que el riesgo descrito es el que tú le dirías en persona."
+/>
+
+<PromptBox
+  title="2. Pedir autorización para un trabajo adicional"
+  prompt={`Al revisar el vehículo hemos visto [PROBLEMA ADICIONAL]. Cuesta [IMPORTE] y retrasa la entrega [PLAZO]. Redacta un mensaje que lo explique y pida un sí o un no claro antes de tocar nada.`}
+  check="No hagas el trabajo sin la autorización. Guarda la respuesta."
+/>
+
+<PromptBox
+  title="3. Avisar de que el coche está listo"
+  prompt={`Escribe un mensaje de máximo 45 palabras para avisar de que el vehículo está listo, con el horario de recogida [HORARIO], el importe [IMPORTE] y las formas de pago [FORMAS].`}
+  check="Que el importe coincide con la factura."
+/>
+
+## Para que vuelvan
+
+Usan solo datos que ya tienes y que el cliente te autorizó a usar.
+
+<PromptBox
+  title="4. Recordatorio de revisión"
+  prompt={`Redacta un recordatorio de revisión para un cliente cuyo último mantenimiento fue en [MES]. Cercano, sin meter miedo, con forma de pedir cita [CANAL] y una frase para no recibir más avisos.`}
+  check="Que tienes permiso del cliente para enviarle recordatorios."
+/>
+
+<PromptBox
+  title="5. Responder una reseña negativa"
+  prompt={`Responde a esta reseña (sin datos personales): [RESEÑA]. Lo que ocurrió: [HECHOS]. Tono calmado, sin discutir, máximo 80 palabras, con invitación a hablarlo por teléfono.`}
+  check="No reveles matrícula, importes ni detalles del cliente en público."
+/>
+
+<PromptBox
+  title="6. Lista de recepción del vehículo"
+  prompt={`Hazme una hoja de recepción para un taller: datos a anotar, estado exterior, objetos dentro, nivel de combustible, síntomas que cuenta el cliente y autorización. En formato de casillas, una página.`}
+  check="Contrástala con lo que exige la normativa de talleres antes de usarla."
+/>
+
+## Preguntas frecuentes
+
+### ¿Puede ChatGPT diagnosticar una avería?
+
+Puede sugerir posibilidades genéricas, pero no ve el coche. No lo uses como diagnóstico.
+
+### ¿Puedo pegar la matrícula o el nombre del cliente?
+
+Mejor no. Usa marcadores y complétalos en tu programa.
+
+## Sigue leyendo
+
+- [Prompts para reclamar facturas impagadas](/prompts/prompts-chatgpt-reclamar-facturas-impagadas)
+- [Prompts para marketing y reseñas](/prompts/prompts-chatgpt-marketing-resenas-redes-pymes)
+- [Comparativa de software de facturación](/facturacion/mejores-software-facturacion-pymes)
+
+---
+
+*Los prompts son borradores que debes revisar antes de usar. Este artículo no contiene asesoramiento legal, fiscal ni técnico.*
