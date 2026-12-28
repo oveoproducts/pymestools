@@ -176,13 +176,13 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'ActiveCampaign', category: 'Email marketing', checked: '2026-11-04', source: 'https://www.activecampaign.com/es/pricing',
+    tool: 'ActiveCampaign', category: 'Email marketing', checked: '2026-12-28', source: 'https://www.activecampaign.com/es/pricing',
     article: { href: '/email-marketing/review-activecampaign', label: 'Review de ActiveCampaign' },
     rows: [
-      { plan: 'Starter', annual: '15 $', note: '1.000 contactos; 1 usuario' },
-      { plan: 'Plus', annual: '49 $', note: '1.000 contactos; 1 usuario' },
-      { plan: 'Pro', annual: '79 $', note: '1.000 contactos; 3 usuarios' },
-      { plan: 'Enterprise', annual: '145 $', note: '1.000 contactos' },
+      { plan: 'Starter', annual: '15 €', note: '1.000 contactos; 1 usuario' },
+      { plan: 'Plus', annual: '49 €', note: '1.000 contactos; 1 usuario' },
+      { plan: 'Pro', annual: '79 €', note: '1.000 contactos; 3 usuarios' },
+      { plan: 'Enterprise', annual: '145 €', note: '1.000 contactos' },
     ],
   },
   {
