@@ -1,14 +1,14 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import brand from '@/data/brand.json'
-import { EMAIL_SOURCES } from '@/lib/email-cost'
+import { EMAIL_SOURCES, EMAIL_TIERS, emailCosts } from '@/lib/email-cost'
 import { brandedTitle } from '@/lib/seo/meta-title'
 import { Calculator } from './Calculator'
 
 const URL = `${brand.siteUrl}/calculadora-coste-email-marketing`
 
 export const metadata: Metadata = {
-  title: brandedTitle('Calculadora: cuánto cuesta el email marketing'),
+  title: brandedTitle('Cuánto cuesta el email marketing: calculadora'),
   description:
     'Compara el precio mensual y anual de GetResponse, Mailchimp y ActiveCampaign según el tamaño de tu lista, con precios comprobados en la web oficial de cada proveedor.',
   alternates: { canonical: URL },
@@ -16,6 +16,13 @@ export const metadata: Metadata = {
 
 export default function CalculadoraCosteEmailPage() {
   const latest = EMAIL_SOURCES.map((s) => s.checked).sort().at(-1)!
+  const eur = (n: number) => n.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+  // Cuota más baja de cada tramo: anual si el proveedor la publica; si no, mensual.
+  const cheapest = EMAIL_TIERS.map((tier) => {
+    const rows = [...emailCosts(tier, 'annual'), ...emailCosts(tier, 'monthly')]
+    const best = rows.filter((r) => r.monthly !== null).sort((a, b) => a.monthly! - b.monthly!)[0]
+    return { tier, ...best }
+  })
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -40,6 +47,26 @@ export default function CalculadoraCosteEmailPage() {
         </header>
 
         <Calculator />
+
+        <section className="mt-10 text-gray-600 leading-relaxed space-y-3">
+          <h2 className="text-lg font-bold text-gray-900">¿Cuánto cuesta el email marketing en España?</h2>
+          <p>
+            Si solo cuentas el programa de envío, para una lista pequeña puede costar poco más de 10 € al mes, y sube
+            con cada tramo de contactos. Esta es la cuota más baja entre las tres herramientas que comparamos:
+          </p>
+          <ul className="list-disc pl-5">
+            {cheapest.map((r) => (
+              <li key={r.tier}>
+                <strong>{r.tier.toLocaleString('es-ES', { useGrouping: true })} contactos:</strong> desde {eur(r.monthly!)} €/mes sin IVA
+                ({r.tool} {r.plan})
+              </li>
+            ))}
+          </ul>
+          <p>
+            Las cuotas más bajas suelen exigir pago anual. Además, cuenta el tiempo de escribir y diseñar los envíos o
+            lo que te cobre quien lo haga por ti: eso no está en estas cifras.
+          </p>
+        </section>
 
         <section className="mt-10 text-sm text-gray-600 leading-relaxed space-y-3">
           <h2 className="text-lg font-bold text-gray-900">Cómo se calcula</h2>
