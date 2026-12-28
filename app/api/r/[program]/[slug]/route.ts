@@ -13,11 +13,14 @@ export async function GET(
   // Bots and unidentified clients go to the merchant's plain site: they must
   // not hit the tracked affiliate link (fake clicks with no conversions can get
   // an affiliate account flagged) nor inflate our own click log.
-  // Browser-like crawlers pass isBot() but never send Sec-Fetch-User: ?1, which
-  // browsers add only on user-activated navigations (a real click). Measured
-  // 30 Nov 2026: only ~14% of logged clicks carried it.
-  const userActivated = req.headers.get('sec-fetch-user') === '?1'
-  if (isBot(req.headers.get('user-agent')) || !userActivated) {
+  // Sec-Fetch-User alone is not enough: on 28 Dec 2026 automated browsers that
+  // send it were still ~99% of the log. A click on one of our buttons is also
+  // same-origin and, because the links carry rel=noreferrer, has no Referer.
+  const fromOurButton =
+    req.headers.get('sec-fetch-user') === '?1' &&
+    req.headers.get('sec-fetch-site') === 'same-origin' &&
+    !req.headers.get('referer')
+  if (isBot(req.headers.get('user-agent')) || !fromOurButton) {
     return NextResponse.redirect(WEBSITE_URLS[programSlug] ?? brand.siteUrl, {
       status: 302,
       headers: { 'Cache-Control': 'no-store' },

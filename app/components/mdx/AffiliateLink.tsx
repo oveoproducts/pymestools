@@ -1,5 +1,6 @@
 import { supabase } from '@/lib/db/client'
 import { WEBSITE_URLS } from '@/lib/website-urls'
+import { AffiliateAnchor } from '@/app/components/AffiliateAnchor'
 
 interface Props {
   programSlug: string
@@ -35,6 +36,12 @@ export async function AffiliateLink({ programSlug, articleSlug, label }: Props) 
   const toolName = program?.name ?? programSlug
   const buttonLabel = label || (isAffiliate ? `Probar ${toolName} gratis` : `Ver ${toolName}`)
 
+  // Only real affiliate links are tracked; direct links stay plain anchors.
+  const Anchor = isAffiliate ? AffiliateAnchor : 'a'
+  const anchorProps = isAffiliate
+    ? { program: programSlug, label: articleSlug }
+    : { target: '_blank', rel: 'nofollow noopener noreferrer', 'data-affiliate': programSlug }
+
   return (
     <div className="not-prose my-8 rounded-2xl border-2 border-blue-200 bg-gradient-to-br from-blue-50 to-indigo-50 p-6 shadow-sm">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -48,11 +55,9 @@ export async function AffiliateLink({ programSlug, articleSlug, label }: Props) 
               : 'Visita la web oficial para ver precios y planes actualizados'}
           </p>
         </div>
-        <a
+        <Anchor
+          {...(anchorProps as { program: string; label: string })}
           href={url}
-          rel={isAffiliate ? 'sponsored nofollow noopener noreferrer' : 'nofollow noopener noreferrer'}
-          target="_blank"
-          data-affiliate={programSlug}
           className="shrink-0 inline-flex items-center justify-center gap-2 rounded-xl px-7 py-3.5 font-bold text-sm transition-all no-underline shadow-md hover:shadow-lg active:scale-95
             bg-blue-600 hover:bg-blue-700 text-white"
         >
@@ -73,7 +78,7 @@ export async function AffiliateLink({ programSlug, articleSlug, label }: Props) 
             <polyline points="15 3 21 3 21 9" />
             <line x1="10" y1="14" x2="21" y2="3" />
           </svg>
-        </a>
+        </Anchor>
       </div>
     </div>
   )
