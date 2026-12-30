@@ -7,7 +7,7 @@ import { SurveyForm } from './SurveyForm'
 
 export const revalidate = 60
 
-const TITLE = 'Encuesta: cómo usan la IA las pymes españolas (2026)'
+const TITLE = 'Encuesta: cómo usan la IA las pymes españolas'
 const DESCRIPTION =
   'Encuesta anónima de 2 minutos sobre el uso de ChatGPT y otras IA en pymes y autónomos de España. Publicaremos los resultados abiertos, con la metodología.'
 

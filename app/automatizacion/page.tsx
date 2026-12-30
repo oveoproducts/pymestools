@@ -5,12 +5,12 @@ import { getArticlesByCategory } from '@/lib/db/articles'
 import { ArticleCard } from '@/app/components/ArticleCard'
 
 export const metadata: Metadata = {
-  title: 'Automatización para pymes en España 2026',
+  title: 'Automatización para pymes en España',
   description:
     'Make, Zapier, n8n y más: herramientas de automatización para pymes españolas. Conecta tus apps, elimina tareas repetitivas y ahorra tiempo.',
   alternates: { canonical: `${brand.siteUrl}/automatizacion` },
   openGraph: {
-    title: 'Automatización para pymes en España 2026',
+    title: 'Automatización para pymes en España',
     description:
       'Make, Zapier, n8n y más: herramientas de automatización para pymes españolas. Conecta tus apps, elimina tareas repetitivas y ahorra tiempo.',
     url: `${brand.siteUrl}/automatizacion`,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Automatización para pymes en España 2026',
+    title: 'Automatización para pymes en España',
     description: 'Make, Zapier, n8n y más: conecta tus apps y elimina tareas repetitivas.',
     images: [`${brand.siteUrl}/api/og?title=Automatización+para+Pymes&type=category`],
   },
@@ -59,7 +59,7 @@ const TOP_TOOLS = [
 const JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Mejores herramientas de automatización para pymes en España 2026',
+  name: 'Mejores herramientas de automatización para pymes en España',
   description:
     'Comparativa de las mejores herramientas de automatización para pymes españolas: Make, Zapier, n8n y Power Automate.',
   url: `${brand.siteUrl}/automatizacion`,
@@ -125,7 +125,7 @@ export default async function AutomatizacionPage() {
             Automatización para pymes
           </p>
           <h1 className="text-4xl font-bold text-gray-900 leading-tight mb-4">
-            Las mejores herramientas de automatización para pymes (2026)
+            Las mejores herramientas de automatización para pymes
           </h1>
           <p className="text-lg text-gray-600 leading-relaxed">
             Una pyme de 10 personas puede ahorrar 10-15 horas semanales automatizando tareas repetitivas:

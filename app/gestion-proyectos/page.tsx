@@ -6,12 +6,12 @@ import { getArticlesByCategory } from '@/lib/db/articles'
 import { ArticleCard } from '@/app/components/ArticleCard'
 
 export const metadata: Metadata = {
-  title: brandedTitle('Gestión de proyectos para pymes en España 2026'),
+  title: brandedTitle('Gestión de proyectos para pymes en España'),
   description:
     'Notion, ClickUp, Asana y Trello: comparativa de herramientas de gestión de proyectos para pymes españolas. Cuál elegir según el tamaño de tu equipo.',
   alternates: { canonical: `${brand.siteUrl}/gestion-proyectos` },
   openGraph: {
-    title: 'Gestión de proyectos para pymes en España 2026',
+    title: 'Gestión de proyectos para pymes en España',
     description:
       'Notion, ClickUp, Asana y Trello: comparativa de herramientas de gestión de proyectos para pymes españolas. Cuál elegir según el tamaño de tu equipo.',
     url: `${brand.siteUrl}/gestion-proyectos`,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gestión de proyectos para pymes en España 2026',
+    title: 'Gestión de proyectos para pymes en España',
     description: 'Notion, ClickUp, Asana y Trello: cuál elegir según el tamaño de tu equipo.',
     images: [`${brand.siteUrl}/api/og?title=Gestión+de+Proyectos+para+Pymes&type=category`],
   },
@@ -60,7 +60,7 @@ const TOP_TOOLS = [
 const JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Mejores herramientas de gestión de proyectos para pymes en España 2026',
+  name: 'Mejores herramientas de gestión de proyectos para pymes en España',
   description:
     'Comparativa de las mejores herramientas de gestión de proyectos para pymes españolas: Notion, ClickUp, Asana y Trello.',
   url: `${brand.siteUrl}/gestion-proyectos`,
@@ -126,7 +126,7 @@ export default async function GestionProyectosPage() {
             Gestión de proyectos para pymes
           </p>
           <h1 className="text-4xl font-bold text-gray-900 leading-tight mb-4">
-            Las mejores herramientas de gestión de proyectos para pymes (2026)
+            Las mejores herramientas de gestión de proyectos para pymes
           </h1>
           <p className="text-lg text-gray-600 leading-relaxed">
             Coordinar un equipo de 5-20 personas por email y WhatsApp escala mal. Las herramientas de

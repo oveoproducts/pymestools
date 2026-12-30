@@ -6,12 +6,12 @@ import { getArticlesByCategory } from '@/lib/db/articles'
 import { ArticleCard } from '@/app/components/ArticleCard'
 
 export const metadata: Metadata = {
-  title: brandedTitle('Software de RRHH para pymes en España 2026'),
+  title: brandedTitle('Software de RRHH para pymes en España'),
   description:
     'Factorial, Sesame, Kenjo y más: comparativa de software de RRHH para pymes españolas. Control horario obligatorio, nóminas y gestión de equipos.',
   alternates: { canonical: `${brand.siteUrl}/recursos-humanos` },
   openGraph: {
-    title: 'Software de RRHH para pymes en España 2026',
+    title: 'Software de RRHH para pymes en España',
     description:
       'Factorial, Sesame, Kenjo y más: comparativa de software de RRHH para pymes españolas. Control horario obligatorio, nóminas y gestión de equipos.',
     url: `${brand.siteUrl}/recursos-humanos`,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Software de RRHH para pymes en España 2026',
+    title: 'Software de RRHH para pymes en España',
     description: 'Factorial, Sesame, Kenjo y más: control horario, nóminas y gestión de equipos.',
     images: [`${brand.siteUrl}/api/og?title=Software+de+RRHH+para+Pymes&type=category`],
   },
@@ -60,7 +60,7 @@ const TOP_TOOLS = [
 const JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Mejores software de RRHH para pymes en España 2026',
+  name: 'Mejores software de RRHH para pymes en España',
   description:
     'Comparativa de los mejores programas de recursos humanos para pymes españolas: control horario, nóminas y gestión de equipos.',
   url: `${brand.siteUrl}/recursos-humanos`,
@@ -126,7 +126,7 @@ export default async function RecursosHumanosPage() {
             Recursos humanos para pymes
           </p>
           <h1 className="text-4xl font-bold text-gray-900 leading-tight mb-4">
-            El mejor software de RRHH para pymes en España (2026)
+            El mejor software de RRHH para pymes en España
           </h1>
           <p className="text-lg text-gray-600 leading-relaxed">
             El control horario es obligatorio en España desde el Real Decreto-ley 8/2019. Una multa

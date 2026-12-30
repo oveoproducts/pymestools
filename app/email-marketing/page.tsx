@@ -6,12 +6,12 @@ import { getArticlesByCategory } from '@/lib/db/articles'
 import { ArticleCard } from '@/app/components/ArticleCard'
 
 export const metadata: Metadata = {
-  title: brandedTitle('Email marketing para pymes en España 2026'),
+  title: brandedTitle('Email marketing para pymes en España'),
   description:
     'Brevo, Mailchimp, Mailrelay y más: comparativa de email marketing para pymes españolas. Planes gratuitos, precios en euros y cuál elegir.',
   alternates: { canonical: `${brand.siteUrl}/email-marketing` },
   openGraph: {
-    title: 'Email marketing para pymes en España 2026',
+    title: 'Email marketing para pymes en España',
     description:
       'Brevo, Mailchimp, Mailrelay y más: comparativa de email marketing para pymes españolas. Planes gratuitos, precios en euros y cuál elegir.',
     url: `${brand.siteUrl}/email-marketing`,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Email marketing para pymes en España 2026',
+    title: 'Email marketing para pymes en España',
     description: 'Brevo, Mailchimp, Mailrelay y más: planes gratuitos, precios en euros y cuál elegir.',
     images: [`${brand.siteUrl}/api/og?title=Email+Marketing+para+Pymes&type=category`],
   },
@@ -60,7 +60,7 @@ const TOP_TOOLS = [
 const JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Mejores herramientas de email marketing para pymes en España 2026',
+  name: 'Mejores herramientas de email marketing para pymes en España',
   description:
     'Comparativa de las mejores plataformas de email marketing para pymes españolas: planes gratuitos, precios y cuál elegir.',
   url: `${brand.siteUrl}/email-marketing`,
@@ -135,7 +135,7 @@ export default async function EmailMarketingPage() {
             Email marketing para pymes
           </p>
           <h1 className="text-4xl font-bold text-gray-900 leading-tight mb-4">
-            Las mejores herramientas de email marketing para pymes en España (2026)
+            Las mejores herramientas de email marketing para pymes en España
           </h1>
           <p className="text-lg text-gray-600 leading-relaxed">
             Enviar newsletters desde Outlook o Gmail no escala. Si tienes una lista de clientes y quieres

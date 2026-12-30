@@ -7,7 +7,7 @@ import { brandedTitle } from '@/lib/seo/meta-title'
 const URL = `${brand.siteUrl}/precios-software-pymes`
 
 export const metadata: Metadata = {
-  title: brandedTitle('Precios de software para pymes: tabla verificada (2026)'),
+  title: brandedTitle('Precios de software para pymes: tabla verificada'),
   description:
     'Precios de CRM, email marketing, SEO y automatización comprobados en la web oficial de cada proveedor, con fecha de verificación y enlace a la fuente.',
   alternates: { canonical: URL },

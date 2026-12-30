@@ -6,12 +6,12 @@ import { getArticlesByCategory } from '@/lib/db/articles'
 import { ArticleCard } from '@/app/components/ArticleCard'
 
 export const metadata: Metadata = {
-  title: brandedTitle('Software de facturación para pymes en España 2026'),
+  title: brandedTitle('Software de facturación para pymes en España'),
   description:
     'Holded, Sage 50, Anfix y más: comparativa de software de facturación para pymes españolas. Verifactu, precios en euros y cuál elegir.',
   alternates: { canonical: `${brand.siteUrl}/facturacion` },
   openGraph: {
-    title: 'Software de facturación para pymes en España 2026',
+    title: 'Software de facturación para pymes en España',
     description:
       'Holded, Sage 50, Anfix y más: comparativa de software de facturación para pymes españolas. Verifactu, precios en euros y cuál elegir.',
     url: `${brand.siteUrl}/facturacion`,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Software de facturación para pymes en España 2026',
+    title: 'Software de facturación para pymes en España',
     description: 'Holded, Sage 50, Anfix y más: Verifactu, precios en euros y cuál elegir.',
     images: [`${brand.siteUrl}/api/og?title=Software+de+Facturación+para+Pymes&type=category`],
   },
@@ -60,7 +60,7 @@ const TOP_TOOLS = [
 const JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Mejores software de facturación para pymes en España 2026',
+  name: 'Mejores software de facturación para pymes en España',
   description:
     'Comparativa de los mejores programas de facturación para pymes españolas: Verifactu, precios y cuál elegir.',
   url: `${brand.siteUrl}/facturacion`,
@@ -134,7 +134,7 @@ export default async function FacturacionPage() {
             Facturación y contabilidad para pymes
           </p>
           <h1 className="text-4xl font-bold text-gray-900 leading-tight mb-4">
-            El mejor software de facturación para pymes en España (2026)
+            El mejor software de facturación para pymes en España
           </h1>
           <p className="text-lg text-gray-600 leading-relaxed">
             Desde 2025, Verifactu es obligatorio para muchas empresas españolas. Si tu software de
