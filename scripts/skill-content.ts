@@ -19,6 +19,7 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import Anthropic from '@anthropic-ai/sdk'
 import { supabase } from '../lib/db/client'
+import { stripFrontmatterYear, stripYear } from '../lib/seo/meta-title'
 
 // ---------------------------------------------------------------------------
 // Types
@@ -167,7 +168,7 @@ Slug: ${slug}
 Tipo: ${articleType}
 Intención de búsqueda: ${keyword.search_intent ?? 'commercial'}
 Herramientas afiliadas: ${affiliateNames.length > 0 ? affiliateNames.join(', ') : 'ninguna específica'}
-Fecha de hoy: ${new Date().toLocaleDateString('es-ES', { month: 'long', year: 'numeric' })}. Úsala en "Última revisión". El año de los títulos y meta títulos es el actual; no uses 2025 ni otro año.`
+Fecha de hoy: ${new Date().toLocaleDateString('es-ES', { month: 'long', year: 'numeric' })}. Úsala en "Última revisión". No pongas ningún año en el título ni en el meta título.`
 
   return { staticText, dynamicText }
 }
@@ -261,7 +262,7 @@ async function generateArticle(keyword: Keyword): Promise<string> {
       (cacheRead || cacheWrite ? `, cache read: ${cacheRead}, cache write: ${cacheWrite}` : '')
   )
 
-  return stripCodeFence(content.text)
+  return stripFrontmatterYear(stripCodeFence(content.text))
 }
 
 /**
@@ -295,7 +296,7 @@ async function insertArticle(
   const tools = await fetchAffiliateSlugs(keyword.affiliate_program_ids ?? [])
 
   const insert: ArticleInsert = {
-    title: keyword.keyword, // TODO: extract from MDX frontmatter
+    title: stripYear(keyword.keyword), // TODO: extract from MDX frontmatter
     slug,
     category: keyword.category ?? 'comparativas',
     type: articleType,

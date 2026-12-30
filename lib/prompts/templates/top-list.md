@@ -10,7 +10,7 @@
 
 ```yaml
 ---
-title: "Los [N] mejores [categoría] para pymes en España ([año])"
+title: "Los [N] mejores [categoría] para pymes en España"
 slug: "mejores-[categoria]-pymes-espana"
 category: "[email_marketing | crm | automation | integraciones]"
 description: "Las [N] mejores herramientas de [categoría] para pymes españolas: precios verificados, comparativa honesta y para quién es cada una."

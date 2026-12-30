@@ -52,29 +52,28 @@ function toolName(slug: string): string {
 }
 
 function buildMetaTitle(title: string, type: string, tools: string[]): string {
-  const year = '2026'
   const t1 = tools[0] ? toolName(tools[0]) : ''
   const t2 = tools[1] ? toolName(tools[1]) : ''
 
   if (type === 'review' && t1) {
-    const t = `Review ${t1} ${year}: opiniones y precio para pymes`
+    const t = `Review ${t1}: opiniones y precio para pymes`
     if (t.length <= META_TITLE_MAX) return t
-    return `Review ${t1} ${year}: opiniones y precio`
+    return `Review ${t1}: opiniones y precio`
   }
 
   if ((type === 'comparison' || type === 'comparativa') && t1 && t2) {
-    const base = `${t1} vs ${t2} ${year}: ¿Cuál elegir para tu pyme?`
+    const base = `${t1} vs ${t2}: ¿Cuál elegir para tu pyme?`
     if (base.length <= 60) return base
-    return `${t1} vs ${t2} ${year}: comparativa para pymes`
+    return `${t1} vs ${t2}: comparativa para pymes`
   }
 
   if (type === 'alternatives' || type === 'alternativas') {
-    if (t1) return `Mejores alternativas a ${t1} en ${year} para pymes`
+    if (t1) return `Mejores alternativas a ${t1} para pymes`
   }
 
   // Default: shorten structurally. Slicing mid-word and appending "…" shipped
   // 26 broken titles to production — never truncate blind.
-  return fitMetaTitle(title, year)
+  return fitMetaTitle(title)
 }
 
 async function main() {

@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url'
 import Anthropic from '@anthropic-ai/sdk'
 import { supabase } from '../lib/db/client'
 import { readArticleBody } from '../lib/content-store'
+import { buildMetaTitle } from '../lib/seo/meta-title'
 
 // ---------------------------------------------------------------------------
 // Types
@@ -145,7 +146,7 @@ async function generateMeta(article: ArticleRow, mdx: string): Promise<MetaResul
 Genera meta title y meta description optimizados para Google.
 Responde SOLO con JSON válido:
 {
-  "metaTitle": "<título ≤60 chars, incluye keyword principal>",
+  "metaTitle": "<título ≤60 chars, incluye keyword principal, sin ningún año>",
   "metaDescription": "<descripción 120-160 chars, incluye CTA y keyword>"
 }`
 
@@ -169,13 +170,13 @@ ${mdx.slice(0, 800)}`
   try {
     const parsed = JSON.parse(clean) as MetaResult
     return {
-      metaTitle: (parsed.metaTitle ?? article.title).slice(0, 60),
+      metaTitle: buildMetaTitle(parsed.metaTitle ?? article.title),
       metaDescription: (parsed.metaDescription ?? '').slice(0, 160),
     }
   } catch {
     console.warn('  ⚠️  Could not parse meta JSON, using article title')
     return {
-      metaTitle: article.title.slice(0, 60),
+      metaTitle: buildMetaTitle(article.title),
       metaDescription: `Guía completa sobre ${article.keywords_primary ?? article.title} para pymes. Aprende todo lo que necesitas saber.`.slice(0, 160),
     }
   }

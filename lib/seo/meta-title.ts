@@ -11,16 +11,25 @@
 
 export const META_TITLE_MAX = 60
 
-/** Strips an existing year and the punctuation artefacts removing it leaves. */
+/**
+ * Removes years from a title. Titles carry no year (owner, 2026-12-30): it
+ * goes stale every January.
+ */
 export function stripYear(title: string): string {
   return title
-    .replace(/\s*[([]?\b(20\d{2})\b[)\]]?/g, '')
-    // "…para pymes en 2026: guía" would otherwise become "…para pymes en: guía"
-    .replace(/\s+\b(en|de|del|para|the)\s*:/gi, ':')
+    // The preposition goes with it, or "…para pymes en 2026" ends in "en".
+    .replace(/\s*[([]?(?:\b(?:en|de|del|para)\s+)?\b20\d{2}\b[)\]]?/gi, '')
     .replace(/\s{2,}/g, ' ')
-    .replace(/\s+([:,.])/g, '$1')
+    .replace(/\s+([:,.?])/g, '$1')
     .replace(/[\s:–-]+$/, '')
     .trim()
+}
+
+/** Applies stripYear to the title lines of an MDX file's frontmatter only. */
+export function stripFrontmatterYear(mdx: string): string {
+  return mdx.replace(/^---\n[\s\S]*?\n---/, (fm) =>
+    fm.replace(/^(?:title|meta_title):.*$/gm, (line) => stripYear(line)),
+  )
 }
 
 /** Words that must not be left dangling at the end of a truncated title. */
@@ -44,29 +53,20 @@ function truncateAtWord(text: string, max: number): string {
 }
 
 /**
- * Returns the longest candidate that fits, preferring to keep the year (it
- * signals freshness in the SERP) and dropping the subtitle before anything else.
+ * Returns the longest candidate that fits, dropping the subtitle before
+ * cutting anything else. Never includes a year.
  */
-export function buildMetaTitle(title: string, year = String(new Date().getFullYear())): string {
+export function buildMetaTitle(title: string): string {
   const clean = stripYear(title)
-  const beforeColon = stripYear(clean.split(/[:–]/)[0] ?? clean).trim()
+  const beforeColon = stripYear(clean.split(/[:–]/)[0] ?? clean)
 
   // Dropping the subtitle only helps when what remains still describes the
   // page. "TicketBAI: qué es y obligaciones…" would otherwise collapse to the
   // bare product name, which says nothing to someone scanning results.
   const MIN_STANDALONE = 25
-  const subtitleUsable = beforeColon.length >= MIN_STANDALONE
 
-  const candidates = [
-    `${clean} (${year})`,
-    clean,
-    subtitleUsable ? `${beforeColon} (${year})` : '',
-    subtitleUsable ? beforeColon : '',
-  ].filter(Boolean)
-
-  for (const c of candidates) {
-    if (c.length <= META_TITLE_MAX) return c
-  }
+  if (clean.length <= META_TITLE_MAX) return clean
+  if (beforeColon.length >= MIN_STANDALONE && beforeColon.length <= META_TITLE_MAX) return beforeColon
 
   return truncateAtWord(clean, META_TITLE_MAX)
 }
