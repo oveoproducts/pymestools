@@ -8,7 +8,7 @@ import { Calculator } from './Calculator'
 const URL = `${brand.siteUrl}/calculadora-coste-crm`
 
 export const metadata: Metadata = {
-  title: brandedTitle('Calculadora: cuánto cuesta un CRM para tu equipo'),
+  title: brandedTitle('Precios de CRM: calcula cuánto cuesta para tu equipo'),
   description:
     'Calcula el coste mensual y anual de Zoho CRM, HubSpot y Pipedrive según tu número de usuarios, con precios comprobados en la web oficial de cada proveedor.',
   alternates: { canonical: URL },
