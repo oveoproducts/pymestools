@@ -48,7 +48,7 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'HubSpot', category: 'CRM', checked: '2026-12-06', source: 'https://www.hubspot.es/pricing/sales',
+    tool: 'HubSpot', category: 'CRM', checked: '2027-01-01', source: 'https://www.hubspot.es/pricing/sales',
     article: { href: '/crm/hubspot-precio-y-planes-2026', label: 'Precios y planes de HubSpot' },
     rows: [
       { plan: 'Gratis', annual: '0 €', note: 'Hasta 2 usuarios' },
@@ -58,7 +58,7 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'GetResponse', category: 'Email marketing', checked: '2026-11-04', source: 'https://www.getresponse.com/es/pricing',
+    tool: 'GetResponse', category: 'Email marketing', checked: '2027-01-01', source: 'https://www.getresponse.com/es/pricing',
     article: { href: '/email-marketing/review-getresponse', label: 'Review de GetResponse' },
     rows: [
       { plan: 'Starter', annual: '13,12 €', monthly: '16 €', note: '1.000 contactos; 1 flujo de automatización' },
@@ -116,7 +116,7 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'Make', category: 'Automatización', checked: '2026-11-26', source: 'https://www.make.com/en/pricing',
+    tool: 'Make', category: 'Automatización', checked: '2027-01-01', source: 'https://www.make.com/en/pricing',
     article: { href: '/automatizacion/review-make', label: 'Review de Make' },
     rows: [
       { plan: 'Core', annual: '9 $', monthly: '10,59 $', note: '10.000 créditos al mes' },
@@ -173,7 +173,7 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'Brevo', category: 'Email marketing', checked: '2026-11-04', source: 'https://www.brevo.com/es/pricing/',
+    tool: 'Brevo', category: 'Email marketing', checked: '2027-01-01', source: 'https://www.brevo.com/es/pricing/',
     article: { href: '/email-marketing/brevo-review-espanol-pymes', label: 'Review de Brevo' },
     rows: [
       { plan: 'Gratis', annual: '0 €', note: 'Hasta 300 emails al día' },
@@ -183,17 +183,17 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'Mailchimp', category: 'Email marketing', checked: '2026-11-04', source: 'https://mailchimp.com/es/pricing/marketing/',
+    tool: 'Mailchimp', category: 'Email marketing', checked: '2027-01-01', source: 'https://mailchimp.com/es/pricing/marketing/',
     article: { href: '/email-marketing/review-mailchimp', label: 'Review de Mailchimp' },
     rows: [
       { plan: 'Free', annual: '0 €', note: 'Para menos de 250 contactos' },
-      { plan: 'Essentials', monthly: 'desde 11,72 €', note: 'Tramo más bajo de contactos; el precio sube con los contactos' },
-      { plan: 'Standard', monthly: 'desde 18,03 €', note: 'Tramo más bajo de contactos' },
-      { plan: 'Premium', monthly: 'desde 315,45 €', note: '268,13 € los primeros 12 meses con la oferta vigente' },
+      { plan: 'Essentials', monthly: 'desde 12,28 €', note: 'Tramo más bajo de contactos; el precio sube con los contactos' },
+      { plan: 'Standard', monthly: 'desde 18,89 €', note: 'Tramo más bajo de contactos' },
+      { plan: 'Premium', monthly: 'desde 330,66 €', note: '281,06 € los primeros 12 meses con la oferta vigente' },
     ],
   },
   {
-    tool: 'ActiveCampaign', category: 'Email marketing', checked: '2026-12-28', source: 'https://www.activecampaign.com/es/pricing',
+    tool: 'ActiveCampaign', category: 'Email marketing', checked: '2027-01-01', source: 'https://www.activecampaign.com/es/pricing',
     article: { href: '/email-marketing/review-activecampaign', label: 'Review de ActiveCampaign' },
     rows: [
       { plan: 'Starter', annual: '15 €', note: '1.000 contactos; 1 usuario' },
