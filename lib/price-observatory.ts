@@ -31,6 +31,23 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
+    tool: 'Freshsales', category: 'CRM', checked: '2026-12-31', source: 'https://www.freshworks.com/es/crm/pricing/',
+    article: { href: '/crm/review-freshsales', label: 'Review de Freshsales' },
+    rows: [
+      { plan: 'Growth', annual: '9 €', note: 'Por usuario. Prueba de 14 días' },
+      { plan: 'Pro', annual: '39 €', note: 'Por usuario' },
+      { plan: 'Enterprise', annual: '59 €', note: 'Por usuario' },
+    ],
+  },
+  {
+    tool: 'Odoo', category: 'CRM', checked: '2026-12-31', source: 'https://www.odoo.com/es_ES/pricing',
+    rows: [
+      { plan: 'Una app gratis', annual: '0 €', note: 'Una sola aplicación, usuarios ilimitados' },
+      { plan: 'Estándar', annual: '14,90 €', note: 'Por usuario; 11,90 € los primeros 12 meses' },
+      { plan: 'Personalizado', annual: '27,90 €', note: 'Por usuario; 22,90 € los primeros 12 meses' },
+    ],
+  },
+  {
     tool: 'HubSpot', category: 'CRM', checked: '2026-12-06', source: 'https://www.hubspot.es/pricing/sales',
     article: { href: '/crm/hubspot-precio-y-planes-2026', label: 'Precios y planes de HubSpot' },
     rows: [
@@ -146,7 +163,7 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'Pipedrive', category: 'CRM', checked: '2026-11-04', source: 'https://www.pipedrive.com/es/pricing',
+    tool: 'Pipedrive', category: 'CRM', checked: '2026-12-31', source: 'https://www.pipedrive.com/es/pricing',
     article: { href: '/crm/review-pipedrive', label: 'Review de Pipedrive' },
     rows: [
       { plan: 'Lite', annual: '14 €', note: 'Por puesto. Prueba gratuita de 14 días' },
@@ -186,7 +203,7 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'Holded', category: 'Facturación', checked: '2026-11-04', source: 'https://www.holded.com/es/precios',
+    tool: 'Holded', category: 'Facturación', checked: '2026-12-31', source: 'https://www.holded.com/es/precios',
     article: { href: '/facturacion/review-holded', label: 'Review de Holded' },
     rows: [
       { plan: 'Light', annual: '0 €', note: '1 usuario; 20 facturas al año' },
@@ -198,12 +215,32 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'Sage 50', category: 'Facturación', checked: '2026-11-04', source: 'https://www.sage.com/es-es/productos/sage-50cloud/',
+    tool: 'Sage 50', category: 'Facturación', checked: '2026-12-31', source: 'https://www.sage.com/es-es/productos/sage-50cloud/precios/',
     article: { href: '/facturacion/holded-vs-sage', label: 'Holded vs Sage' },
     rows: [
-      { plan: 'Essential', annual: '45 €', note: 'Hasta 2 usuarios; contrato anual' },
-      { plan: 'Standard', annual: '102 €', note: 'Hasta 5 usuarios; contrato anual' },
-      { plan: 'Premium', annual: '154 €', note: 'Más de 5 usuarios; contrato anual' },
+      { plan: 'Essential', monthly: '65 €', note: 'Versión local, contrato mensual; hasta 2 usuarios' },
+      { plan: 'Standard', monthly: '145 €', note: 'Hasta 5 usuarios' },
+      { plan: 'Premium', monthly: '219 €', note: 'Más de 5 usuarios' },
+    ],
+  },
+  {
+    tool: 'Anfix', category: 'Facturación', checked: '2026-12-31', source: 'https://www.anfix.com/precios',
+    article: { href: '/facturacion/review-anfix', label: 'Review de Anfix' },
+    rows: [
+      { plan: 'Básico', annual: '4,99 €', note: '60 facturas al año; 1 usuario' },
+      { plan: 'Avanzado', annual: '12,49 €', note: '300 facturas al año; 2 usuarios' },
+      { plan: 'Profesional', annual: '24,99 €', note: '1.200 facturas al año; 5 usuarios' },
+      { plan: 'Empresarial', annual: '58,33 €', note: '6.000 facturas al año; 9 usuarios' },
+      { plan: 'Premium', annual: '83,33 €', note: 'Sin límite de facturas' },
+    ],
+  },
+  {
+    tool: 'Contasimple', category: 'Facturación', checked: '2026-12-31', source: 'https://www.contasimple.com/precios/',
+    article: { href: '/facturacion/review-contasimple', label: 'Review de Contasimple' },
+    rows: [
+      { plan: 'Básico', annual: '0 €', note: '12 documentos al año' },
+      { plan: 'Profesional', annual: '10,95 €', note: '500 documentos al año' },
+      { plan: 'Ultimate', annual: '15,95 €', note: 'Documentos ilimitados' },
     ],
   },
   {
@@ -216,7 +253,7 @@ export const PRICE_TOOLS: PriceTool[] = [
     ],
   },
   {
-    tool: 'Notion', category: 'Productividad', checked: '2026-11-04', source: 'https://www.notion.com/es/pricing',
+    tool: 'Notion', category: 'Productividad', checked: '2026-12-31', source: 'https://www.notion.com/es/pricing',
     article: { href: '/productividad/notion-precio-y-planes-2026', label: 'Precios y planes de Notion' },
     rows: [
       { plan: 'Gratuito', annual: '0 €' },
